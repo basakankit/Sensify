@@ -1,2 +1,2 @@
-# Sensify_Wi-Fi-Sensing
+# Sensify
 Privacy-Preserving Wireless Intelligence PoC
